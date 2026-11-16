@@ -1,5 +1,5 @@
-Tiendas revisadas: 7848 · a menos de 12 km: 28
-Precios leídos: 32 · a menos de 12 km de 28025: 0
+Tiendas revisadas: 7913 · a menos de 12 km: 28
+Precios leídos: 31 · a menos de 12 km de 28025: 0
   Mercadona  observaciones:    0 · productos con precio:  0/72
   Lidl       observaciones:    0 · productos con precio:  0/72
   Aldi       observaciones:    0 · productos con precio:  0/72
@@ -8,5 +8,5 @@ Precios leídos: 32 · a menos de 12 km de 28025: 0
   Alcampo    observaciones:    0 · productos con precio:  0/72
   Ahorramás  observaciones:    0 · productos con precio:  0/72
 Utilizables (con coordenadas y unidad de precio): 0 · distancia mínima a 28025: 1000000000.0 km
-Ciudades más frecuentes: [('ES/Madrid', 29), ('ES/Leganés', 1), ('ES/Getafe', 1), ('ES/Alcorcón', 1)]
+Ciudades más frecuentes: [('ES/Madrid', 28), ('ES/Leganés', 1), ('ES/Getafe', 1), ('ES/Alcorcón', 1)]
 Ejemplo de registro: {"id": 171634, "product_id": 2696761, "location_id": 4729, "proof_id": 59765, "product": {"id": 2696761, "code": "8480010206562", "source": "off", "source_last_synced": "2026-10-27T14:29:09.495663Z", "product_name": "crema de cacahuete", "image_url": "https://images.openfoodfacts.org/images/products/848/001/020/6562/front_eu.19.400.jpg", "product_quantity": 400, "product_quantity_unit": "g", "quantity": "400g", "categories_tags": ["en:plant-based-foods-and-beverages", "en:plant-based-foods", "en:legumes-and-their-products", "en:spreads", "en:plant-based-spreads", "en:oilseed-purees", "en:legume-butters", "en:peanut-butters"], "brands": "Eroski", "brands_tags": ["Eroski"], "labels_tags": ["en:no-gluten", "en:nutriscore", "en:nutriscore-grade-c"], "nutriscore_grade": "b", "ecoscore_grade": "e", "nova_group": 1, "creator": "kiliweb", "unique_scans_n": 6, "price_count": 1, "price_currency_count": 1, "location_count": 1, "location_type_osm_country_count": 1, "user_count": 1, "proof_count": 1, "created": "2024-01-11T06:37:31.270528Z", "updated": "2026-10-27T14:29:09.497584Z"}, "location": {"id": 4729, "osm_brand_logo_url": "https://raw.githubusercontent.com/openfoodfacts/brand-images/refs/heads/main/xx/stores/eroski.png", "type": "OSM", "osm_id": 13074137901, "osm_type": "NODE", "osm_name": "Eroski", "osm_display_name": "Eroski, 47, Paseo de Extremadura, Puerta del Ángel, Latina, Madrid, Comunidad de Madrid, 28011, España", "osm_tag_key": "shop", "osm_tag_value": "supermarket", "os
